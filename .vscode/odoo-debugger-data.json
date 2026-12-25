@@ -1,0 +1,37 @@
+{
+    "projects": [],
+    "versions": {
+        "846c7112-31af-4049-a979-067379afdb08": {
+            "id": "846c7112-31af-4049-a979-067379afdb08",
+            "name": "Default Version",
+            "odooVersion": "17.0",
+            "settings": {
+                "debuggerName": "odoo:17.0",
+                "debuggerVersion": "1.0.0",
+                "portNumber": 8017,
+                "shellPortNumber": 5017,
+                "limitTimeReal": 0,
+                "limitTimeCpu": 0,
+                "maxCronThreads": 0,
+                "extraParams": "--log-handler,odoo.addons.base.models.ir_attachment:WARNING",
+                "devMode": "--dev=all",
+                "dumpsFolder": "/dumps",
+                "odooPath": "./odoo",
+                "enterprisePath": "./enterprise",
+                "designThemesPath": "./design-themes",
+                "customAddonsPath": "./custom-addons",
+                "pythonPath": "./venv/bin/python",
+                "subModulesPaths": "",
+                "installApps": "",
+                "upgradeApps": "",
+                "postSwitchCommands": [],
+                "managedPaths": []
+            },
+            "isActive": true,
+            "createdAt": "2026-11-11T07:22:11.887Z",
+            "updatedAt": "2026-11-11T07:22:11.887Z"
+        }
+    },
+    "activeVersion": "846c7112-31af-4049-a979-067379afdb08",
+    "dbTemplates": []
+}
