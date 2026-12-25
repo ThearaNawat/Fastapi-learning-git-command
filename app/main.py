@@ -17,3 +17,5 @@ from models import user
 app = FastAPI(title="Scalable API")
 app.include_router(api_router, prefix="/api/v1")
 register_exception_handlers(app)
+
+print("Hello from main")
