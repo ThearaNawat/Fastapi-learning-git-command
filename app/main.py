@@ -19,5 +19,5 @@ app.include_router(api_router, prefix="/api/v1")
 register_exception_handlers(app)
 
 print("Hello from main")
-print("Hello from main")
+
 print("Hello from main")
